@@ -31,7 +31,7 @@ Ciallo ～(∠・ω< )⌒★! 折腾原生桌面应用、代理网络工具与�
 
 <!-- PROJECTS:START -->
 <p align="left">
-  <a href="https://github.com/arukas/ClashTray"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-1-light.svg" /><img align="center" alt="arukas/ClashTray (157 commits)" src="./assets/project-1-light.svg" /></picture></a>
+  <a href="https://github.com/arukas/ClashTray"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-1-light.svg" /><img align="center" alt="arukas/ClashTray (167 commits)" src="./assets/project-1-light.svg" /></picture></a>
 </p>
 <p align="left">
   <a href="https://github.com/arukas/Javi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-2-light.svg" /><img align="center" alt="arukas/Javi (206 commits)" src="./assets/project-2-light.svg" /></picture></a>
