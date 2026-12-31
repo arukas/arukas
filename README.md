@@ -40,7 +40,7 @@ Ciallo ～(∠・ω< )⌒★! 折腾原生桌面应用、代理网络工具与�
   <a href="https://github.com/arukas/nanmonee"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-3-light.svg" /><img align="center" alt="arukas/nanmonee (43 commits)" src="./assets/project-3-light.svg" /></picture></a>
 </p>
 <p align="left">
-  <a href="https://github.com/arukas/nanmonee-node"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-4-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-4-light.svg" /><img align="center" alt="arukas/nanmonee-node (26 commits)" src="./assets/project-4-light.svg" /></picture></a>
+  <a href="https://github.com/arukas/nanmonee-node"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-4-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-4-light.svg" /><img align="center" alt="arukas/nanmonee-node (27 commits)" src="./assets/project-4-light.svg" /></picture></a>
 </p>
 <p align="left">
   <a href="https://github.com/arukas/scheer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-5-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-5-light.svg" /><img align="center" alt="arukas/scheer (24 commits)" src="./assets/project-5-light.svg" /></picture></a>
